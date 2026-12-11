@@ -146,6 +146,11 @@ for a few iterations and stored in a separate SQLite database.
 
 ---
 
+
+## Research validation with Quant Skills
+
+Before interpreting an evolutionary search, use [PWB Quant Skills](https://github.com/paperswithbacktest/quant-skills) as an optional research checklist. Its overfitting-detection, financial-ml-validation and strategy-falsification skills cover complete trial logs, selection sensitivity, chronological holdouts and execution checks. The skills can be loaded by compatible coding agents; they do not automatically change AlphaEvolve's evaluator or install its dependencies. Check the original experiment's pins and use a separate research environment for newer numerical APIs.
+
 ## 🤝 Contributing
 
 1. Fork the repo & create your feature branch (`git checkout -b feat/new-feature`).
